@@ -8,9 +8,9 @@ This project explores how a local large language model and geospatial analysis c
 
 | Corridor | Map | Main finding |
 | --- | --- | --- |
-| Phoenix to Las Vegas | [View map](outputs/Amtrak_Route_Phoenix_AZ_to_Las_Vegas_NV.png) | The five-stop itinerary included Kingman and Needles, but the sequence doubled back toward Lake Havasu City after Kingman. |
-| Detroit to Atlanta | [View map](outputs/Amtrak_Route_Detroit_MI_to_Atlanta_GA.png) | The itinerary connected Toledo, Columbus, Cincinnati, and Knoxville. Maysville added a visible detour between Cincinnati and Lexington. |
-| Philadelphia to Irvine | [View map](outputs/Amtrak_Route_Philadelphia_PA_to_Irvine_CA.png) | The cross-country itinerary stayed close to the reference corridor and included Indianapolis, Kansas City, and Flagstaff. |
+| Phoenix to Las Vegas | [View map](Amtrak_Route_Phoenix_AZ_to_Las_Vegas_NV.png) | The five-stop itinerary included Kingman and Needles, but the sequence doubled back toward Lake Havasu City after Kingman. |
+| Detroit to Atlanta | [View map](Amtrak_Route_Detroit_MI_to_Atlanta_GA.png) | The itinerary connected Toledo, Columbus, Cincinnati, and Knoxville. Maysville added a visible detour between Cincinnati and Lexington. |
+| Philadelphia to Irvine | [View map](Amtrak_Route_Philadelphia_PA_to_Irvine_CA.png) | The cross-country itinerary stayed close to the reference corridor and included Indianapolis, Kansas City, and Flagstaff. |
 
 ## Methodology
 
